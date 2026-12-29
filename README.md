@@ -58,9 +58,9 @@ Results reflect hands-on training exercises and reviewed execution evidence, not
 
 | Course                                              | Status                                           |
 | --------------------------------------------------- | ------------------------------------------------ |
-| Setting a Foundation for Successful Test Automation | Completed — certificate reviewed                 |
-| Introduction to JavaScript                          | Completion reported — certificate review pending |
-| Python Programming                                  | Completion reported — certificate review pending |
+| [Setting a Foundation for Successful Test Automation](https://testautomationu.applitools.com/certificate/?id=7ea9c6cb) | Completed — certificate reviewed                 |
+| [Introduction to JavaScript](https://testautomationu.applitools.com/certificate/?id=01ab9e82) | Completed — certificate reviewed |
+| [Python Programming](https://testautomationu.applitools.com/certificate/?id=106c1c8c) | Completed — certificate reviewed |
 
 [View credential records](https://github.com/hermit-codes/qa-portfolio/blob/main/certifications.md)
 
